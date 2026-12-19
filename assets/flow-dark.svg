@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-label="Observe, Analyse, Act, Automate with agents">
+<defs>
+  <linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#7cf5c4" stop-opacity="0"/><stop offset="0.5" stop-color="#7cf5c4" stop-opacity="0.5"/><stop offset="1" stop-color="#8b9cff" stop-opacity="0"/></linearGradient>
+  <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+  .pill { fill: #12141b; stroke: rgba(255,255,255,0.08); stroke-width: 1; }
+  .goal { stroke: #7cf5c4; stroke-opacity: 0.45; }
+  .label { font: 600 17px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #e8eaf0; }
+  .goal-label { fill: #7cf5c4; }
+  .sub { font: 400 12.5px ui-monospace, 'Cascadia Code', SFMono-Regular, Consolas, 'Liberation Mono', monospace; fill: #9097a6; }
+  .arrow { fill: none; stroke: #626a7a; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .step { animation: hl 6s ease-in-out infinite; }
+  .s1 { animation-delay: 1.5s; } .s2 { animation-delay: 3s; } .s3 { animation-delay: 4.5s; }
+  @keyframes hl { 0%, 30%, 100% { filter: none; } 8%, 20% { filter: drop-shadow(0 0 8px #7cf5c4); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g class="step s0">
+  <rect x="59" y="22" width="230" height="66" rx="14" class="pill"/>
+  <text x="174" y="51" class="label" text-anchor="middle">Observe</text>
+  <text x="174" y="72" class="sub" text-anchor="middle">telemetry and logs</text>
+</g>
+<path d="M299,50 L307,55 L299,60" class="arrow"/>
+<g class="step s1">
+  <rect x="323" y="22" width="240" height="66" rx="14" class="pill"/>
+  <text x="443" y="51" class="label" text-anchor="middle">Analyse</text>
+  <text x="443" y="72" class="sub" text-anchor="middle">anomalies and forecasts</text>
+</g>
+<path d="M573,50 L581,55 L573,60" class="arrow"/>
+<g class="step s2">
+  <rect x="597" y="22" width="230" height="66" rx="14" class="pill"/>
+  <text x="712" y="51" class="label" text-anchor="middle">Act</text>
+  <text x="712" y="72" class="sub" text-anchor="middle">human in the loop</text>
+</g>
+<path d="M837,50 L845,55 L837,60" class="arrow"/>
+<g class="step s3">
+  <rect x="861" y="22" width="280" height="66" rx="14" class="pill goal"/>
+  <text x="1001" y="51" class="label goal-label" text-anchor="middle">Automate with agents</text>
+  <text x="1001" y="72" class="sub" text-anchor="middle">agents keep it fixed</text>
+</g>
+<line x1="73" y1="100" x2="1127" y2="100" stroke="url(#line)" stroke-width="1.5"/>
+<circle r="3.5" cy="100" fill="#7cf5c4" filter="url(#glow)"><animate attributeName="cx" values="73;1127" dur="6s" repeatCount="indefinite"/></circle>
+</svg>
