@@ -1,4 +1,4 @@
-## Hi, I'm Sumit
+## Hi, I'm Sumit Ranjan
 
 I'm an AI/ML engineer based in Hyderabad. Most of my time goes into an enterprise network observability platform, where I work with network, security and operations teams to find the problems they've learned to live with, and then build software that solves them.
 
